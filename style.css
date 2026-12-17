@@ -7,7 +7,7 @@
    Variabel (--nama) = satu tempat untuk mengatur warna.
    Ganti --primary, seluruh website ikut berubah. */
 :root {
-  --bg: #ffffff;        /* latar utama */
+  --bg: #F5F5F5;        /* latar utama */
   --bg-alt: #f3f4f6;    /* latar selang-seling */
   --text: #1f2937;      /* warna teks */
   --muted: #6b7280;     /* teks pudar */
